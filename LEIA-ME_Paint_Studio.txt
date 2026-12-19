@@ -1,0 +1,59 @@
+PAINT STUDIO — CLONE DO PAINT EM PYTHON
+======================================
+
+ARQUIVO PRINCIPAL
+-----------------
+Paint_Clone_Upgrade.py
+
+REQUISITOS
+----------
+- Python 3.9 ou superior.
+- Biblioteca Pillow.
+- Tkinter (normalmente já acompanha a instalação oficial do Python no Windows).
+
+INSTALAÇÃO DO PILLOW
+--------------------
+Abra o Prompt de Comando ou o terminal do VS Code e execute:
+
+    python -m pip install --upgrade pillow
+
+COMO EXECUTAR
+-------------
+1. Salve Paint_Clone_Upgrade.py em uma pasta.
+2. Abra o terminal nessa pasta.
+3. Execute:
+
+    python Paint_Clone_Upgrade.py
+
+FERRAMENTAS
+-----------
+Pincéis: lápis, caneta, marcador, giz de cera, spray e borracha.
+Edição: balde de tinta, conta-gotas, texto e recorte.
+Formas: linha, seta, retângulo, retângulo arredondado, quadrado, elipse,
+círculo, triângulo, diamante, pentágono, hexágono, octógono, estrelas,
+nuvem e coração.
+
+Também há preenchimento das formas, escolha de cores, controle de espessura,
+tamanho de fonte, zoom, ajuste à janela, grade, abrir imagens, salvar em PNG,
+JPEG, BMP e WebP, girar e espelhar a imagem.
+
+ATALHOS
+-------
+Ctrl + N       Novo desenho
+Ctrl + O       Abrir imagem
+Ctrl + S       Salvar
+Ctrl + Shift + S  Salvar como
+Ctrl + Z       Desfazer
+Ctrl + Y       Refazer
+Ctrl + roda do mouse  Aproximar/afastar o zoom
+[              Diminuir espessura do pincel
+]              Aumentar espessura do pincel
+Esc            Cancelar a ação atual
+
+OBSERVAÇÕES
+-----------
+- O desenho é mantido em memória enquanto o programa está aberto. Salve o
+  arquivo para conservar seu trabalho.
+- O histórico de desfazer/refazer é limitado para evitar consumo excessivo
+  de memória, especialmente com imagens grandes.
+- Imagens com transparência são abertas sobre um fundo branco.
